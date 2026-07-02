@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+backend/.venv/
+backend/cache/
+
+# Node (frontend/ has its own .gitignore for node_modules/dist)
+
+# Env
+.env.local
+
+# Logs
+nohup.out
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
